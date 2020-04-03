@@ -1,4 +1,4 @@
-## Section 1.1 - Perfoming DICOM to NIfTI file format conversion
+## 1.1 - Perfoming DICOM to NIfTI file format conversion
 
 **Usage Context:** 'dcm2niix()' is a tool written in C that will convert DICOM files to the NIfTI format. The tool is included as a part of MRIcroGL, a program provided by the NeuroImaging Tools and Resources Collaboratory (NITRC). The IUSM Connectivity Pipeline utilizes this tool at various stages whenever DICOM-to-NIfTI conversion is required.
 
@@ -14,7 +14,7 @@
 
 ---
 
-## Section 1.2 - Denoising T1 data
+## 1.2 - Denoising T1 data
 
 **Usage Context:** The connectivity pipeline uses an optimized blockwise nonlocal means (ONLM) denoising filter to denoise T1 MRI data. First, the pipeline reads data from the preceding DICOM-to-NIfTI conversion step using the FreeSurfer function 'MRIread()'. Then the data is processed using 'f_denoise_T1()' where the ONLM filter is applied. Finally, the data is rewritten to '.nii' format using 'MRIwrite()' another function provided by FreeSurfer.
 
@@ -32,7 +32,7 @@
 
 ---
 
-## Section 1.3 - Performing bias field correction and subcortical segmentation
+## 1.3 - Performing bias field correction and subcortical segmentation
 
 **Usage Context:** The pipeline employs a separate pipeline provided by the FMRIB Software Library (FSL) called FSL ANAT. The flags '--noreg, --nononlinreg, --noseg' are used within FSL ANAT to ensure that only bias field correction and subcortical segmentation is performed. These two analyses are part of two separate FSL features, FSL FAST and FSL FIRST, which are contained within the FSL ANAT pipeline. Additional settings for bias field correction and cropping are provided using the '--nobias, --weakbias', and/or '--nocrop' flags.
 
@@ -52,7 +52,7 @@
 
 ---
 
-### Section 1.4 - Performing brain extraction
+### 1.4 - Performing brain extraction
 
 **Usage Context:** The pipeline provides different options for removing any non-brain tissue from the data being processed. Two main options are provided: ANTs (Advanced Normalization Tools) brain extraction, or FSL BET (FMRIB Software Library Brain Extraction Tool). If ANTs is utilized for extraction, two additional configurations are provided: an MICCAI (Medical Image Computing and Computer Assisted Intervention) version or an NKI (Nathan Kline Institute) version provided through ANTs. During this portion of the pipeline, these tools are utilized to extract the brain from any surrounding non-brain tissue.
 
