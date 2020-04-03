@@ -52,7 +52,7 @@
 
 ---
 
-### 1.4 - Performing brain extraction
+## 1.4 - Performing brain extraction
 
 **Usage Context:** The pipeline provides different options for removing any non-brain tissue from the data being processed. Two main options are provided: ANTs (Advanced Normalization Tools) brain extraction, or FSL BET (FMRIB Software Library Brain Extraction Tool). If ANTs is utilized for extraction, two additional configurations are provided: an MICCAI (Medical Image Computing and Computer Assisted Intervention) version or an NKI (Nathan Kline Institute) version provided through ANTs. During this portion of the pipeline, these tools are utilized to extract the brain from any surrounding non-brain tissue.
 
