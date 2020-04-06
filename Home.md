@@ -2,7 +2,7 @@ Welcome to the IUSM-ConnPipe wiki! Here you will find links to pages describing 
 
 ---
 
-## IUSM-ConnPipe Wiki
+## Key Sections
 
 * [T1: Part A](https://github.com/IUSCA/IUSM-ConnPipe/wiki/1.-T1:-Part-A)
 * [T1: Part B](https://github.com/IUSCA/IUSM-ConnPipe/wiki/2.-T1:-Part-B)
