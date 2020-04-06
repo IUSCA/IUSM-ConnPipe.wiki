@@ -2,7 +2,7 @@ Welcome to the IUSM-ConnPipe wiki! Here you will find links to pages describing 
 
 ---
 
-## Key Sections
+## Sections
 
 * [T1: Part A](https://github.com/IUSCA/IUSM-ConnPipe/wiki/1.-T1:-Part-A)
 * [T1: Part B](https://github.com/IUSCA/IUSM-ConnPipe/wiki/2.-T1:-Part-B)
@@ -11,7 +11,7 @@ Welcome to the IUSM-ConnPipe wiki! Here you will find links to pages describing 
 
 ---
 
-## Key Pipeline Features:
+## Key Pipeline Features
 
 **Process T1 Data**
 * Denoise T1 data
