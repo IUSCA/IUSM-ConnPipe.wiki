@@ -8,6 +8,7 @@ Welcome to the IUSM-ConnPipe wiki! Here you will find links to pages describing 
 * [T1: Part B](https://github.com/IUSCA/IUSM-ConnPipe/wiki/2.-T1:-Part-B)
 * [fMRI](https://github.com/IUSCA/IUSM-ConnPipe/wiki/3.-fMRI)
 * [DWI: Part A](https://github.com/IUSCA/IUSM-ConnPipe/wiki/4.-DWI:-Part-A)
+* [DWI: Part B](https://github.com/IUSCA/IUSM-ConnPipe/wiki/5.-DWI:-Part-B)
 
 ---
 
